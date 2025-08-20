@@ -9,9 +9,3 @@ docker run --gpus all --memory="16g" --shm-size="16g" -dit --name openvino_conta
 ```
 docker exec -it openvino_container bash
 ```
-
-##  STEP-3 
-
-```
-conda activate base 
-```
