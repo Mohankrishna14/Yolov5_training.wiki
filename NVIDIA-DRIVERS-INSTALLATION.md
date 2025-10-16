@@ -131,6 +131,8 @@ sudo docker run -it --gpus all nvidia/cuda:12.2.2-devel-ubuntu20.04 nvcc --versi
 
 
 
+------------------------------------------------------------------------------------------
+<img width="816" height="441" alt="image" src="https://github.com/user-attachments/assets/81d193a7-f090-4f8d-9917-cc796c19caf1" />
 
 
   
