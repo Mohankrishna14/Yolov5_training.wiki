@@ -51,6 +51,7 @@ sudo apt autoclean
 
 ## 6. Nvidia driver installation 
 *any one of the below commands is enough
+
 (i) auto installing 
 ```
 sudo ubuntu-drivers autoinstall
