@@ -14,6 +14,8 @@ lsmod | grep nouveau
 *if any nouveau drivers are find execute the below command, otherwise not needed
 ```
 cat /etc/modprobe.d/blacklist-nvidia-nouveau.conf
+```
+```
 blacklist nouveau
 options nouveau modeset=0
 ```
