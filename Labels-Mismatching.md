@@ -1,7 +1,7 @@
 Step:-1  **Separate the Labels which are wrongly labelled**
 ```
 mkdir -p change_labels
-grep -rl "^3 " labels --include="*.txt" | xargs -I {} cp "{}" change_labels/
+grep -rl "^3 " labels --include="*.txt" | xargs -I {} mv "{}" change_labels/
 
 ```
 Step:-2
