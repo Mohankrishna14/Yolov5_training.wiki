@@ -9,3 +9,21 @@ docker run --gpus all --memory="16g" --shm-size="16g" -dit --name openvino_conta
 ```
 docker exec -it openvino_container bash
 ```
+
+Model convertion
+
+```
+   python3 /home/yolov5/export.py --img 320 --weights last.pt --include pb
+```
+
+```
+   python3 mo_tf.py --input_model last.pb --output_dir . 
+```
+
+```
+ docker cp  openvino_container:/opt/intel/openvino_2021.4.752/deployment_tools/model_optimizer/last.bin .
+
+ docker cp  openvino_container:/opt/intel/openvino_2021.4.752/deployment_tools/model_optimizer/last.xml .
+
+ docker cp  openvino_container:/opt/intel/openvino_2021.4.752/deployment_tools/model_optimizer/last.mapping .
+```
